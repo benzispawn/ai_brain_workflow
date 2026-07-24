@@ -1,0 +1,10 @@
+id: review-documentation
+type: task
+version: 1
+description: Check public behavior, configuration, API, and migration documentation.
+inputs: [diff, repository-context]
+prompt: { ref: prompts/pr-review/documentation.md }
+tools: [{ ref: tools/git-diff.yaml }, { ref: tools/repository-search.yaml }]
+data: [{ ref: data/decisions/README.md }]
+evaluations: [{ ref: evaluations/finding-quality.yaml }]
+outputs: [findings]

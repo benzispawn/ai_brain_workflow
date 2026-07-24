@@ -1,0 +1,8 @@
+id: aggregate-findings
+type: task
+version: 1
+description: Validate, deduplicate, normalize, and order reviewer findings.
+inputs: [findings]
+prompt: { ref: prompts/pr-review/aggregate.md }
+evaluations: [{ ref: evaluations/severity-rules.yaml }]
+outputs: [findings, summary]

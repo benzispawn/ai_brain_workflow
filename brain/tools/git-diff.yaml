@@ -1,0 +1,4 @@
+id: git-diff
+type: tool
+version: 1
+description: Collect a bounded unified Git diff using argument arrays.

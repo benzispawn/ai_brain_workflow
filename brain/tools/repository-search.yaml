@@ -1,0 +1,4 @@
+id: repository-search
+type: tool
+version: 1
+description: Select bounded repository context from changed files and imports.

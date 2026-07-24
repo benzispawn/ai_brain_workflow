@@ -1,0 +1,4 @@
+id: test-runner
+type: tool
+version: 1
+description: Record supplied test execution evidence without claiming execution.

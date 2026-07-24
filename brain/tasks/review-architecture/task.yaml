@@ -1,0 +1,15 @@
+id: review-architecture
+type: task
+version: 1
+description: Check dependency direction, boundaries, coupling, APIs, and decisions.
+inputs: [diff, repository-context]
+prompt: { ref: prompts/pr-review/architecture.md }
+tools:
+  [{ ref: tools/git-diff.yaml }, { ref: tools/architecture-validator.yaml }]
+data:
+  [
+    { ref: data/architecture/dependency-rules.yaml },
+    { ref: data/architecture/overview.md },
+  ]
+evaluations: [{ ref: evaluations/finding-quality.yaml }]
+outputs: [findings]

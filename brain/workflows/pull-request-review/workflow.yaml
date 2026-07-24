@@ -1,0 +1,21 @@
+id: pull-request-review
+type: workflow
+version: 1
+description: Review a proposed repository change using specialized reviewers.
+inputs: [diff, changed-files, repository-context]
+steps:
+  - id: architecture
+    task: { ref: tasks/review-architecture/task.yaml }
+  - id: tests
+    task: { ref: tasks/review-tests/task.yaml }
+  - id: security
+    task: { ref: tasks/review-security/task.yaml }
+  - id: maintainability
+    task: { ref: tasks/review-maintainability/task.yaml }
+  - id: documentation
+    task: { ref: tasks/review-documentation/task.yaml }
+    optional: true
+  - id: aggregate
+    task: { ref: tasks/aggregate-findings/task.yaml }
+    dependsOn: [architecture, tests, security, maintainability, documentation]
+outputs: [findings, summary, report]

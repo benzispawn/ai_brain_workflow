@@ -1,0 +1,4 @@
+id: finding-quality
+type: evaluation
+version: 1
+description: Findings require changed-file evidence and actionable recommendations.

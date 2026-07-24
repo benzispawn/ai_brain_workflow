@@ -1,0 +1,4 @@
+id: architecture-validator
+type: tool
+version: 1
+description: Apply repository dependency direction rules.

@@ -1,0 +1,10 @@
+id: review-tests
+type: task
+version: 1
+description: Assess behavioral test coverage for changed behavior.
+inputs: [diff, repository-context]
+prompt: { ref: prompts/pr-review/tests.md }
+tools: [{ ref: tools/git-diff.yaml }, { ref: tools/test-runner.yaml }]
+data: [{ ref: data/standards/testing.md }]
+evaluations: [{ ref: evaluations/finding-quality.yaml }]
+outputs: [findings]

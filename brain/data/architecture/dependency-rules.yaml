@@ -1,0 +1,8 @@
+id: dependency-rules
+type: data
+version: 1
+description: Forbidden dependency direction rules.
+rules:
+  - id: core-no-infra
+    from: [src/domain, src/core]
+    forbidden: [src/infrastructure, infra]

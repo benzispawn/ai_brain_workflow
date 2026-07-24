@@ -1,0 +1,4 @@
+id: severity-rules
+type: evaluation
+version: 1
+description: Severity reflects supported impact; uncertainty lowers confidence.

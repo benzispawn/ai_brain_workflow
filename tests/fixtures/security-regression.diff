@@ -1,0 +1,7 @@
+diff --git a/src/auth/owner.ts b/src/auth/owner.ts
+index 1111111..2222222 100644
+--- a/src/auth/owner.ts
++++ b/src/auth/owner.ts
+@@ -1,3 +1,3 @@
+-  if (!isOwner(user, resource)) throw new Error('forbidden');
++  return resource;

@@ -1,0 +1,10 @@
+id: review-security
+type: task
+version: 1
+description: Check changed code for supported security regressions.
+inputs: [diff, repository-context]
+prompt: { ref: prompts/pr-review/security.md }
+tools: [{ ref: tools/git-diff.yaml }, { ref: tools/repository-search.yaml }]
+data: [{ ref: data/standards/security.md }]
+evaluations: [{ ref: evaluations/severity-rules.yaml }]
+outputs: [findings]
